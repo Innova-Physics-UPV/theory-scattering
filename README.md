@@ -1,6 +1,6 @@
-# PROJECT_NAME
+# theory-scattering
 
-PROJECT_DESCRIPTION
+Scattering and its cross-sections: Rutherford, Coulomb, Rayleigh and Klein-Nishina, with simulations in Geant4. A work of the Theoretical Physics division.
 
 A project of [Innova Physics UPV](https://github.com/Innova-Physics-UPV), a student team of the Universitat Politècnica de València within Generación Espontánea. How the team works is in the [handbook](https://github.com/Innova-Physics-UPV/handbook).
 
